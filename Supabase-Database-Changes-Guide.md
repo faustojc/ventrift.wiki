@@ -1,5 +1,3 @@
-
-# Supabase Database Changes Guide
 This guide explains how to make database changes (migrations) with the Supabase CLI and what to do if you create a new table.
 
 ## Prerequisites
